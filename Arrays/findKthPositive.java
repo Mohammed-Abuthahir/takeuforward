@@ -1,4 +1,4 @@
-// 367. Kth Missing Positive Number
+// 367. Kth Missing Positive Numbe
 import java.util.*;
 import java.util.Scanner;
 import java.util.Arrays;
