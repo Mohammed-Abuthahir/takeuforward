@@ -1,4 +1,3 @@
-
 // 901. Deletion of the head of LL
 import java.util.*;
 import java.util.Scanner;
