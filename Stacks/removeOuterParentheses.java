@@ -1,4 +1,4 @@
-// 420. Remove Outermost Parentheses
+// 420. Remove Outermost Parenthes
 import java.util.*;
 import java.util.Scanner;
 import java.util.Arrays;
