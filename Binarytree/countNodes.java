@@ -1,4 +1,4 @@
-// 263. Count total nodes in a complete BT
+// 263. Count total nodes in a complete BT or Size of Binary Tree
 import java.util.*;
 import java.util.Scanner;
 import java.util.Arrays;
@@ -11,16 +11,10 @@ class countNodes{
             this.val = val;
         }
     }
-    public static void countNode(TreeNode root, ArrayList<Integer> nums){
-        if(root == null) return;
-        nums.add(root.val);
-        countNode(root.left, nums);
-        countNode(root.right, nums);
-    }
+    
     public static int countNode(TreeNode root){
-        ArrayList<Integer> nums = new ArrayList<>();
-        countNode(root, nums);
-        return nums.size();
+        if(root == null) return 0;
+        return 1 + countNode(root.left) + countNode(root.right);
     }
     public static void main(String[] args){
         TreeNode root = new TreeNode(1);
